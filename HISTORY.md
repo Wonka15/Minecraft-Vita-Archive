@@ -6,7 +6,7 @@ This document records the public history of Minecraft: Legacy Console Edition (L
 
 These events and projects must not be conflated:
 
-- **LCE source-code leak** refers to the alleged circulation of an October 2014-era Minecraft: Legacy Console Edition source tree. Public reporting describes it as multi-platform material that included a PS Vita target. Its provenance, completeness, and authenticity have not been independently established by this repository.
+- **LCE source-code leak** refers to the alleged circulation of Minecraft: Legacy Console Edition source material. Public reporting describes multi-platform material, including a PS Vita target, and places some material in the 2014 era. A preservation-catalog entry separately labels a PS Vita source-code item with a December 17, 2014 date and records a January 1, 2016 release-page title; its notes caution that the build date is inferred from file metadata and may be incorrect. These differing labels should not be collapsed into one confirmed build date. Provenance, completeness, and authenticity have not been independently established by this repository.
 - **Modern Legacy** refers to a subsequent community project and its own releases. It is not the name of the original source-code leak.
 - **Minecraft: PlayStation Vita Edition** refers to the official commercial game released for PS Vita.
 
@@ -14,7 +14,7 @@ These events and projects must not be conflated:
 
 | Date | Event | What the available source says | Status |
 |---|---|---|---|
-| February 28, 2026 | Earliest located public discussion of the alleged LCE source-code leak | A Reddit post titled “LCE SOURCE CODE FROM 2014 JUST LEAKED” discusses an alleged 2014 source-code leak. | Community discussion; not proof of origin or authenticity |
+| February 28, 2026 | Public leak record and community discussion | A Hidden Palace catalog entry records a release date of February 28, 2026, attributes the release to “Anon” and origin to 4chan, and lists a PS Vita source-code item. A Reddit discussion with a similar date also appeared. | Catalog/community records; not proof of original author's identity or authenticity |
 | March 2, 2026 | Gaming press coverage | Spilled.gg reported that an alleged source repository contained targets for several legacy platforms, including PS Vita, and characterized the material as dating to around the TU18 era. | Secondary reporting; not independently verified here |
 | March 2, 2026 | Additional press coverage | Dexerto reported that the material had circulated through anonymous online channels and noted uncertainty about its origins. | Secondary reporting |
 | 2026 onward | Community preservation and development activity | Community projects and discussions continued to reference legacy console development and PS Vita possibilities. | Individual claims and project milestones require their own primary sources |
@@ -37,7 +37,7 @@ Version references such as Modern Legacy 0.9.0, 0.9.3, and 0.9.6 belong in the [
 
 The identity of the person or people responsible for the original leak has not been reliably established by the sources listed here. This repository will not guess at or assign credit to an alleged leaker based on rumor.
 
-The earliest public discussion located during this research is the Reddit post linked below. That is a citation for an early public discussion, **not an attribution to the original leaker**.
+The preservation-catalog record attributes the release to “Anon” and lists 4chan as its origin, but this does not establish the real-world identity of the original source or prove who first obtained or posted the material. The Reddit post is an early located discussion, **not an attribution to the original leaker**.
 
 Contributors to later community projects should be credited for their own work when their authorship is publicly and reliably documented. Historical acknowledgment does not imply endorsement, affiliation, or permission to redistribute another person's work.
 
@@ -46,7 +46,8 @@ Contributors to later community projects should be credited for their own work w
 1. Reddit, “LCE SOURCE CODE FROM 2014 JUST LEAKED,” February 28, 2026: https://www.reddit.com/r/Minecraftlegacymode/comments/1rhhnbi/lce_source_code_from_2014_just_leaked/
 2. Spilled.gg, “Minecraft Legacy Console Edition Source Code & Builds”: https://spilled.gg/minecraft-legacy-console-edition-source-code-builds/
 3. Dexerto, “Huge Minecraft leak exposes old console edition versions”: https://www.dexerto.com/minecraft/huge-minecraft-leak-exposes-old-console-edition-versions-3326961/
-4. Minecraft Legacy community organization (self-description and project index): https://github.com/MinecraftConsole
+4. Hidden Palace, “Minecraft: Legacy Console Edition / Jan 1, 2016 source code” (catalog metadata; notes warn that the build date may be incorrect): https://hiddenpalace.org/Assets/Minecraft_Legacy_Console_Edition/Jan_1%2C_2016_Source_Code
+5. Minecraft Legacy community organization (self-description and project index): https://github.com/MinecraftConsole
 
 These sources have different evidentiary value. Community posts and project self-descriptions are useful records of what participants said; press reports are secondary accounts. None, by itself, proves the identity of the leaker or grants rights to use the material.
 
