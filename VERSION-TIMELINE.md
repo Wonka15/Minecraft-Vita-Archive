@@ -24,7 +24,7 @@ See [HISTORY.md](HISTORY.md) for sources, context, attribution limits, and the d
 | Minecraft: PlayStation Vita Edition | Official product | To research | Official historical product references required | Pending |
 | Minecraft Vita 0.8.7 | Community-referenced build | To verify | User-provided community archive reference; no files mirrored here | Unverified |
 | Modern Legacy 0.9.0 | Community project | To verify | Public announcement or release notes required | Pending |
-| Modern Legacy 0.9.3 | Community project | To verify | Community-reported release and mirror references | Pending |
+| Modern Legacy 0.9.3 | Community project | Date not established by the available screenshot | [Reddit discussion](https://www.reddit.com/r/VitaPiracy/s/pC4JvMFM66) shows a commenter sharing full data, replacement/update, and VPK download links for 0.9.3 | Community-reported; files, authorship, provenance, and licensing not independently verified |
 | Modern Legacy 0.9.6 | Community project | To verify | Release announcement or changelog required | Pending |
 | Modern Legacy — later releases | Community project | Ongoing | Official public release notes required | Pending |
 | PS Vita SMP project | Community infrastructure proposal | To verify | Community announcement; operational status unconfirmed | Announcement only |
