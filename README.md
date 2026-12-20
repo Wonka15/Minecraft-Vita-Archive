@@ -16,6 +16,14 @@ The project begins with research and documentation. Its future technical directi
 
 We want a project that is understandable, maintainable, and welcoming to contributors—including people learning software development and developers using automated coding assistants.
 
+## Historical context
+
+The material and community activity associated with the **original Modern Legacy leak** form part of the recent history of Minecraft Vita preservation and development. Its circulation drew attention to previously unavailable material and helped prompt wider technical discussion and community experimentation around the Vita edition.
+
+This repository recognizes that historical significance and aims to document the events, versions, and community projects that followed. Historical recognition is not a claim of ownership, permission to redistribute leaked material, or endorsement of any unauthorized release. Where the original source, date, authorship, or provenance is uncertain, this project will say so rather than present an assumption as fact.
+
+See [VERSION-TIMELINE.md](VERSION-TIMELINE.md) for the developing historical record.
+
 ## Project goals
 
 - Preserve factual release history, technical notes, and community knowledge.
