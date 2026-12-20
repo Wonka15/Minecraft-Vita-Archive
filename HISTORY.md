@@ -115,13 +115,38 @@ The announcement also describes a four-part distribution layout: a full data pac
 
 **Download URLs are intentionally not reproduced in this archive.** The original post included external file-hosting destinations, but this historical record does not link to, mirror, or endorse those downloads. The files have not been independently inspected here, and their authorship, provenance, integrity, safety, and redistribution permissions are not established by the announcement text alone.
 
-### Architecture and multiplayer compatibility: developer-reported explanation
+### Architecture and lineage: developer clarification
 
-A separate explanation supplied by the archive maintainer describes Modern Legacy as continuing to build on a Java Edition-derived foundation associated with leaked 4J Studios Minecraft Vita Edition source material. The explanation says the project is not currently a Bedrock Edition implementation.
+A December 13, 2026 public Reddit discussion titled [Modern Legacy release trailer](https://www.reddit.com/r/Minecraftlegacymode/comments/1yjuahh/modern_legacy_release_trailer/) contains statements attributed to the Couchlight Studios account. In that discussion, the developer describes Modern Legacy as the 2014 Legacy Console Edition source-code leak adapted for Windows and Linux, and explicitly distinguishes it from Java Edition. The developer also says it is not Java Edition, while noting that it can connect to Java servers.
 
-It proposes that Bedrock players could potentially connect indirectly by using a hosted Java Edition server with Geyser, which bridges Bedrock clients to Java servers. It also describes native or direct Bedrock compatibility as a substantial future engineering project because Bedrock's network protocol changes over time and differs from Java Edition.
+This is a significant correction to earlier community descriptions. The ability to connect to Java servers, use Java texture packs, or transfer Java worlds does not establish that the game itself is Java Edition. The archive therefore records Modern Legacy as a developer-described Legacy Console Edition-derived project, while treating the exact source lineage and implementation details as not independently audited.
 
-These statements are recorded as **developer/community-reported technical context**, not as an independently verified code audit. This archive has not authenticated the alleged source-code lineage, inspected the relevant implementation, tested Geyser interoperability, or confirmed current protocol compatibility. Geyser is a protocol bridge; its existence does not mean the Vita client itself supports Bedrock networking.
+The PS Vita Alive catalog independently describes Modern Legacy as a custom homebrew fork of Minecraft PS Vita Edition. Its catalog record lists title ID `LCEM00001`, version `0.8.8`, date `2026-11-08`, a VPK of approximately 18 MB, and a separate game-data archive of approximately 1.18 GB. It associates the catalog entry with the author ID `couchlight-studios`. The catalog's description mentions Java 26.3, but that wording should not be interpreted as proof that the game engine is Java Edition; the developer's later clarification explicitly says otherwise.
+
+**Important limitation:** the catalog entry is metadata, not a source-code repository or an independently verified architecture report. This archive has not obtained or audited the project's source tree, build scripts, executable, or dependencies. We cannot yet confirm exactly how the Windows/Linux build relates to the Vita build, which code was changed, or how the Vita executable is produced.
+
+### PS Vita Alive package and resource investigation
+
+The public [PS Vita Alive Modern Legacy catalog record](https://github.com/VegettoSan/PSVitaAlive/blob/main/apps/minecraft-modern-legacy.json) lists two main distribution components:
+
+- **VPK:** the installable PS Vita application package, listed at approximately 18 MB.
+- **Game Files:** a separate archive listed at approximately 1.18 GB, with the catalog specifying extraction under `ux0:data/` and a `Minecraft` directory.
+
+The catalog record currently lists version **0.8.8**, not 0.9.0 or 0.9.7. It also lists a Discord community link. The record's “Verified” status is the catalog's own status field; it is not a legal or source-code audit by this archive.
+
+A separate technical report in the PS Vita Alive repository, [Minecraft ZIP directory stall follow-up (November 24, 2026)](https://github.com/VegettoSan/PSVitaAlive/blob/main/docs/MINECRAFT_ZIP_DIRECTORY_STALL_FOLLOWUP_20261124.md), documents an extraction-performance investigation involving the Modern Legacy game-data archive. The report describes a ZIP with 10,637 entries and approximately 1.2 GB of uncompressed content. It identifies a large collection of small PCM audio files under `Minecraft/Common/Modern/sound/bee/` and reports severe slowdowns during file creation/open operations on actual Vita hardware.
+
+The report's measurements suggest that filesystem operations in a directory containing many small files were a major observed bottleneck in those tests. It does **not** establish that the archive is corrupt, that libzip is defective, or that the resource layout is incorrect. The report also explicitly states that the extraction attempts did not complete and that some proposed extractor changes remained experimental.
+
+These findings help document the scale and organization of the distributed resource package. They do not reveal the game's source code or prove the internal engine architecture.
+
+### Research status and next technical questions
+
+The most useful next research step is a lawful, metadata-focused inspection of a legitimately obtained VPK and data package, if access and permission allow. Relevant questions include executable architecture, application metadata, linked libraries, version strings, configuration files, resource layout, and build identifiers. Such inspection should avoid publishing proprietary game content, extracting or redistributing copyrighted assets, or treating binary strings as definitive proof of source lineage.
+
+The archive has not yet inspected the maintainer-referenced 0.9.7 files. **Modern Legacy 0.9.7 remains a separate, not-yet-inspected research item.** The PS Vita Alive catalog record examined for this entry identifies version 0.8.8; the 0.9.0 announcement documented elsewhere is a separate version reference.
+
+
 
 **Version distinction:** this feature announcement and its four-part distribution description explicitly identify **Modern Legacy 0.9.0**. They must not be attributed to 0.9.7 without separate evidence. The 0.9.7 files mentioned elsewhere by the maintainer remain a separate, not-yet-inspected research item.
 
@@ -133,3 +158,17 @@ The archive maintainer supplied the YouTube channel URL [@couchlightstudios](htt
 The channel URL is a primary destination for material published under that channel identity, but the archive has not independently reviewed or authenticated the channel's videos, upload dates, or statements in this entry. Individual videos should be cited separately when they are used to support a specific release date, feature claim, authorship claim, or technical explanation. The channel reference alone does not prove ownership of the Discord server, authorship of every Modern Legacy component, or rights to redistribute any files.
 
 **Channel:** https://youtube.com/@couchlightstudios
+
+
+## PS Vita Alive catalog and technical investigation
+
+The [PS Vita Alive catalog entry for Minecraft Modern Legacy](https://github.com/VegettoSan/PSVitaAlive/blob/main/apps/minecraft-modern-legacy.json) records title ID `LCEM00001`, version 0.8.8, a November 8, 2026 catalog date, an approximately 18 MB VPK, and a separate approximately 1.18 GB game-data archive. The catalog associates the entry with the author ID `couchlight-studios`. Its description calls the project a custom homebrew fork of Minecraft PS Vita Edition. The catalog's mention of Java 26.3 is not evidence that the game engine is Java Edition; the developer's later public clarification distinguishes Modern Legacy from Java Edition.
+
+The PS Vita Alive repository also contains a [November 24, 2026 technical report](https://github.com/VegettoSan/PSVitaAlive/blob/main/docs/MINECRAFT_ZIP_DIRECTORY_STALL_FOLLOWUP_20261124.md) about slow extraction of the Modern Legacy game-data archive. It reports 10,637 ZIP entries and approximately 1.2 GB of uncompressed content, with a large sequence of small PCM audio files under `Minecraft/Common/Modern/sound/bee/`. Tests on Vita hardware recorded prolonged slowdowns around file-opening and creation operations. The report leaves the root cause unresolved and notes that extraction did not complete. It is evidence about package structure and installer performance, not a source-code audit.
+
+**Sources added:**
+- PS Vita Alive, [Modern Legacy catalog metadata](https://github.com/VegettoSan/PSVitaAlive/blob/main/apps/minecraft-modern-legacy.json).
+- PS Vita Alive, [Minecraft ZIP directory stall follow-up](https://github.com/VegettoSan/PSVitaAlive/blob/main/docs/MINECRAFT_ZIP_DIRECTORY_STALL_FOLLOWUP_20261124.md).
+- Reddit, [Modern Legacy release trailer discussion](https://www.reddit.com/r/Minecraftlegacymode/comments/1yjuahh/modern_legacy_release_trailer/), December 13, 2026; developer statements are attributed to the account participating in that discussion.
+
+These records do not grant permission to redistribute game files, leaked source code, VPKs, data archives, or proprietary assets.
