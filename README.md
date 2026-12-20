@@ -18,11 +18,11 @@ We want a project that is understandable, maintainable, and welcoming to contrib
 
 ## Historical context
 
-The material and community activity associated with the **original Modern Legacy leak** form part of the recent history of Minecraft Vita preservation and development. Its circulation drew attention to previously unavailable material and helped prompt wider technical discussion and community experimentation around the Vita edition.
+The reported **Minecraft: Legacy Console Edition (LCE) source-code leak** is part of the recent history of Minecraft Vita preservation and community research. Public reporting in 2026 described an alleged multi-platform source tree with a PS Vita target. Its authenticity, completeness, origin, and licensing have not been independently established by this project.
 
-This repository recognizes that historical significance and aims to document the events, versions, and community projects that followed. Historical recognition is not a claim of ownership, permission to redistribute leaked material, or endorsement of any unauthorized release. Where the original source, date, authorship, or provenance is uncertain, this project will say so rather than present an assumption as fact.
+This event is distinct from **Modern Legacy**, a subsequent community project with its own releases. We document the leak as a historical event without claiming ownership, endorsing unauthorized distribution, or suggesting that public availability grants permission to use the material.
 
-See [VERSION-TIMELINE.md](VERSION-TIMELINE.md) for the developing historical record.
+See [HISTORY.md](HISTORY.md) for the sourced historical record and [VERSION-TIMELINE.md](VERSION-TIMELINE.md) for separate product and community-project entries.
 
 ## Project goals
 
