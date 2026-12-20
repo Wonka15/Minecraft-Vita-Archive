@@ -124,3 +124,12 @@ It proposes that Bedrock players could potentially connect indirectly by using a
 These statements are recorded as **developer/community-reported technical context**, not as an independently verified code audit. This archive has not authenticated the alleged source-code lineage, inspected the relevant implementation, tested Geyser interoperability, or confirmed current protocol compatibility. Geyser is a protocol bridge; its existence does not mean the Vita client itself supports Bedrock networking.
 
 **Version distinction:** this feature announcement and its four-part distribution description explicitly identify **Modern Legacy 0.9.0**. They must not be attributed to 0.9.7 without separate evidence. The 0.9.7 files mentioned elsewhere by the maintainer remain a separate, not-yet-inspected research item.
+
+
+## Couchlight Studios: YouTube channel reference
+
+The archive maintainer supplied the YouTube channel URL [@couchlightstudios](https://youtube.com/@couchlightstudios) and identified it as the channel associated with Couchlight Studios, the name connected by the maintainer to Modern Legacy. The handle is preserved here as a creator-channel reference for further research.
+
+The channel URL is a primary destination for material published under that channel identity, but the archive has not independently reviewed or authenticated the channel's videos, upload dates, or statements in this entry. Individual videos should be cited separately when they are used to support a specific release date, feature claim, authorship claim, or technical explanation. The channel reference alone does not prove ownership of the Discord server, authorship of every Modern Legacy component, or rights to redistribute any files.
+
+**Channel:** https://youtube.com/@couchlightstudios
