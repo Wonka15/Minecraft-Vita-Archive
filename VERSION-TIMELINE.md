@@ -47,3 +47,12 @@ Do not link to unauthorized game-file downloads. Prefer official announcements, 
 ## Corrections
 
 Open an issue or pull request with a source supporting the proposed correction. Preserve uncertainty when evidence is incomplete.
+
+
+### Modern Legacy 0.9.0 — community feature announcement
+
+A community announcement supplied to this archive describes 0.9.0 as a major update with bug fixes, hitching and FPS improvements, and quality-of-life changes. Its claimed features include minigames and PSN cross-play, world sharing between Modern Legacy players, Java texture packs, a Java-side world-transfer/conversion mod, account login, ad-hoc/LAN play, restored PSN leaderboards, Hardcore mode, persistent coordinates and day counter, Modrinth-based basic texture-pack access, render distance up to 10 (with a reported performance trade-off), revised Vita-style menus, clearer fonts, restored packs, world customization options, and further fixes.
+
+These are announcement claims, not independently verified test results. The announcement describes separate full-data, updated-data, VPK, and Java transfer-mod components. **The external download URLs are deliberately omitted**; this archive is documentation, not a download index. The supplied announcement identifies this release as **0.9.0**, not 0.9.7.
+
+A separate developer/community explanation says the project continues to use a Java Edition-derived foundation and does not currently provide direct Bedrock support. It mentions a Java server with Geyser as a possible indirect cross-play route, while describing direct Bedrock support as a larger future project due to protocol differences and ongoing changes. This technical description has not been independently tested or audited.
