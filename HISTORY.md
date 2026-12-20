@@ -45,7 +45,7 @@ Community reports and firsthand observations describe project files being distri
 
 As of this repository's current public-source review, no public GitHub source repository for the relevant project has been identified. This is a limited research observation, not proof that no source exists elsewhere, that no private repository exists, or that the project has no license. The availability, authorship, provenance, and licensing of Discord-distributed files have not been independently verified by this repository. Do not mirror or submit private Discord files, binaries, game assets, leaked code, or other material without documented permission and a clear license.
 
-The Reddit post is not sufficient evidence to identify its deleted author as Couchlight Studios. Any connection between the account, the Discord server, Couchlight Studios, and a specific project should be added only when supported by attributable public evidence.
+The Reddit screenshots supplied for this research show a deleted account participating in the discussion, including beneath a comment sharing a Discord invitation. The project maintainer identifies that deleted account as Couchlight Studios based on their knowledge of the account. The displayed screenshot itself does not show the deleted account's former username, so this identification is recorded as maintainer-provided attribution and is not independently verifiable from the screenshot alone. Any further claims about server ownership, file authorship, or project development should be supported separately.
 
 ## Attribution and credit
 
