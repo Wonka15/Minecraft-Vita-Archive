@@ -70,3 +70,18 @@ These sources have different evidentiary value. Community posts and project self
 This project does not host, mirror, link to downloads of, or claim ownership of leaked source code, game binaries, VPKs, updates, or proprietary assets. Public availability is not a license. Do not submit material unless you can establish that you have the right to publish it here.
 
 This document is historical commentary and does not provide legal clearance for copying, compiling, modifying, or distributing any third-party material.
+
+
+## Modern Legacy 0.9.3: reported cloud-file distribution
+
+A Reddit discussion about Minecraft on PS Vita includes a comment by the account **Loops-Mctwist** that shares three separate links described as:
+
+1. **Full data files** — a data-file package for the setup.
+2. **Replacement/update files** — a separate package described as replacement or update files.
+3. **VPK** — a PS Vita installable package.
+
+The separation is a useful historical detail: the discussion suggests that the 0.9.3 setup was being circulated as multiple components through external cloud-hosted links, rather than solely as one bundled download. The linked cloud destinations and their contents have not been independently inspected as part of this archive, and the screenshot does not establish who created or licensed the files. These links are recorded as evidence of a reported distribution method, not as download recommendations.
+
+**Source:** [Reddit discussion in r/VitaPiracy](https://www.reddit.com/r/VitaPiracy/s/pC4JvMFM66). The relevant screenshots were supplied by the archive maintainer. The account names and labels are transcribed from the supplied screenshots; the screenshots should be retained as research evidence when the original image attachments are available for repository upload.
+
+This archive does not mirror the cloud files, provide replacement links, or host the VPK, game data, or other proprietary material. A link being publicly visible does not establish permission to redistribute its contents.
