@@ -33,6 +33,20 @@ Modern Legacy and its numbered releases must be tracked independently from the a
 
 Version references such as Modern Legacy 0.9.0, 0.9.3, and 0.9.6 belong in the [version timeline](VERSION-TIMELINE.md) as separate community-project entries. Until primary release notes are available, feature lists and dates should be labeled as reported or unverified.
 
+## Minecraft PS Vita Discord community (August 2023 onward)
+
+A Reddit post titled “[Minecraft PS Vita discord server!](https://www.reddit.com/r/VitaPiracy/comments/15hxg1f/minecraft_ps_vita_discord_server/)” was published in r/VitaPiracy on August 4, 2023. It invited readers to a Minecraft PS Vita Discord community and described community activities including multiplayer, voice and text channels, PSN-related sharing, and plans for written guides about custom skins and modifications. The post used the phrase “Build Everywhere.” The Reddit account is now displayed as deleted; its identity and any connection to later project names or operators have not been established by this post alone.
+
+The associated public invitation is [Minecraft PS Vita Discord](https://discord.com/invite/minecraft-ps-vita-discord-1136939403596533900). The existence and public description of a Discord community are historical facts; they do not, by themselves, establish who owns or operates the server, who authored any files distributed there, or what rights apply to those files.
+
+### Source availability and distribution model
+
+Community reports and firsthand observations describe project files being distributed through the Discord server while the corresponding project source code is not publicly published in a GitHub repository. This should be understood as a **reported closed-source distribution model**, not as a finding of wrongdoing. A downloadable compiled release can be publicly distributed while its source remains private.
+
+As of this repository's current public-source review, no public GitHub source repository for the relevant project has been identified. This is a limited research observation, not proof that no source exists elsewhere, that no private repository exists, or that the project has no license. The availability, authorship, provenance, and licensing of Discord-distributed files have not been independently verified by this repository. Do not mirror or submit private Discord files, binaries, game assets, leaked code, or other material without documented permission and a clear license.
+
+The Reddit post is not sufficient evidence to identify its deleted author as Couchlight Studios. Any connection between the account, the Discord server, Couchlight Studios, and a specific project should be added only when supported by attributable public evidence.
+
 ## Attribution and credit
 
 The identity of the person or people responsible for the original leak has not been reliably established by the sources listed here. This repository will not guess at or assign credit to an alleged leaker based on rumor.
