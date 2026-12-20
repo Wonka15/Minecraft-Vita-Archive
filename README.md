@@ -1,4 +1,4 @@
-# Minecraft Vita Revival
+# Minecraft Vita Archive
 
 **An independent community research, preservation, and development project for Minecraft on PlayStation Vita.**
 
@@ -10,7 +10,7 @@
 
 ## About
 
-Minecraft Vita Revival aims to document the history and technical ecosystem of Minecraft on PlayStation Vita and to support lawful, transparent community development.
+Minecraft Vita Archive aims to document the history and technical ecosystem of Minecraft on PlayStation Vita and to support lawful, transparent community development.
 
 The project begins with research and documentation. Its future technical direction will be determined after reviewing the provenance and licensing of relevant code and dependencies.
 
