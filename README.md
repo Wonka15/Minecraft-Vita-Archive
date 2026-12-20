@@ -74,7 +74,7 @@ See [ROADMAP.md](ROADMAP.md) and [VERSION-TIMELINE.md](VERSION-TIMELINE.md).
 Contributions are welcome, subject to the project rules.
 
 Before opening a pull request:
-- Read [CONTRIBUTING.md](CONTRIBUTING.md).
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [license and reuse policy](LICENSE-POLICY.md).
 - Include sources for factual claims and version information.
 - Identify the author and license of submitted code.
 - Do not submit game files, leaked source, proprietary assets, or material with unclear provenance.
@@ -86,7 +86,7 @@ By submitting a contribution, you confirm that you have the right to submit it u
 
 This repository does not grant permission to use Minecraft software, source code, trademarks, or assets.
 
-Original contributions may be licensed separately once their ownership and provenance are clear. **No blanket open-source license is applied to third-party or unverified material.** Until a license is added to a particular original component, do not assume it is licensed for reuse.
+Original contributions may be licensed separately once their ownership and provenance are clear. See [LICENSE-POLICY.md](LICENSE-POLICY.md) for the current reuse rules and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for provenance requirements. **No blanket open-source license is applied to third-party or unverified material.** Until a license is added to a particular original component, do not assume it is licensed for reuse.
 
 Third-party components must retain their original copyright notices and license terms.
 
