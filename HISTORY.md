@@ -172,3 +172,26 @@ The PS Vita Alive repository also contains a [November 24, 2026 technical report
 - Reddit, [Modern Legacy release trailer discussion](https://www.reddit.com/r/Minecraftlegacymode/comments/1yjuahh/modern_legacy_release_trailer/), December 13, 2026; developer statements are attributed to the account participating in that discussion.
 
 These records do not grant permission to redistribute game files, leaked source code, VPKs, data archives, or proprietary assets.
+
+
+## Cross-platform LCE architecture research: Xbox 360, PS3, PS Vita, and Wii U
+
+The archive has begun a separate technical comparison of Legacy Console Edition (LCE) platforms. The goal is to understand the shared lineage and platform-specific engineering without distributing game files or leaked source.
+
+A public Xbox 360 research project, [Minecraft-Xbox-360-Decompilation](https://github.com/LCERD/Minecraft-Xbox-360-Decompilation), describes itself as a functional decompilation of Xbox 360 Minecraft Legacy Title Update 2. Its README explains that a functional decompilation aims for a compilable, functionally equivalent implementation and does not necessarily recreate the original binary byte-for-byte. The project lists reverse-engineering tools and the Xbox 360 development kit among its requirements, and says the original game is needed to obtain assets. The repository describes the work as a personal project whose activity had paused and was being revived; its status and completeness should be checked before relying on it.
+
+A separate LCE decompilation project, [Sekai-Moeru/MinecraftLCE](https://github.com/Sekai-Moeru/MinecraftLCE), focuses on Nintendo Switch Edition and explains why Wii U Edition is valuable to reverse-engineering research: its executable contains function symbols that can help researchers identify corresponding functions in another LCE edition. The project's README also describes compiler and standard-library differences between older and newer console generations, which complicate direct matching. This is a technical research explanation, not evidence that Modern Legacy used Wii U code.
+
+There is also a publicly visible multi-target build-configuration lead: a repository named MinecraftLCE-7thGen describes a Visual Studio solution with Xbox 360, PS3, and PS Vita targets. Its own README describes the material as leaked source code. In keeping with this archive's rights policy, this archive does not link to, mirror, reproduce, or endorse that code. Its claims are recorded only as a lead for further lawful corroboration, not as an independent source audit.
+
+### Cautious architecture model
+
+These public research leads are consistent with a broad LCE architecture in which gameplay and world systems were shared across platforms while platform-specific build targets and integration layers handled differences in graphics, input, audio, networking, storage, packaging, and console services. Later editions may retain shared systems while evolving features and implementation details. This is a high-level research model, not a verified map of Modern Legacy's source tree.
+
+### What can be inferred about Modern Legacy
+
+The developer-participated December 13, 2026 discussion cited above describes Modern Legacy as an adaptation of the 2014 LCE source-code leak for Windows and Linux, and explicitly distinguishes it from Java Edition. Combined with the wider LCE research, one plausible explanation is that the developers retained substantial LCE game logic, adapted platform-dependent systems for desktop, and added or backported features.
+
+That remains a hypothesis. This archive has no evidence that Couchlight Studios directly used the Xbox 360 decompilation project, copied Wii U code, or assembled Modern Legacy from multiple console executables. Shared behavior, file formats, or LCE ancestry do not by themselves prove direct code reuse.
+
+For the structured comparison, see [ARCHITECTURE-RESEARCH.md](ARCHITECTURE-RESEARCH.md). The research questions include the degree of shared Xbox 360/Vita code, platform-specific systems, possible feature backports, and the relationship between Modern Legacy's desktop and Vita builds. No proprietary source, executables, VPKs, game data, or assets are hosted by this archive.
