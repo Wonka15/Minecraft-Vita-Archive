@@ -195,3 +195,62 @@ The developer-participated December 13, 2026 discussion cited above describes Mo
 That remains a hypothesis. This archive has no evidence that Couchlight Studios directly used the Xbox 360 decompilation project, copied Wii U code, or assembled Modern Legacy from multiple console executables. Shared behavior, file formats, or LCE ancestry do not by themselves prove direct code reuse.
 
 For the structured comparison, see [ARCHITECTURE-RESEARCH.md](ARCHITECTURE-RESEARCH.md). The research questions include the degree of shared Xbox 360/Vita code, platform-specific systems, possible feature backports, and the relationship between Modern Legacy's desktop and Vita builds. No proprietary source, executables, VPKs, game data, or assets are hosted by this archive.
+
+
+## Modern Legacy: reported Vita performance, audio, rendering, and community discussion
+
+**Evidence type:** User-supplied transcriptions of public Reddit comments and a developer reply, described by the archive maintainer as appearing in a discussion approximately two months before this entry was prepared (December 20, 2026). The exact post URL, comment permalinks, usernames, and original timestamps were not supplied with these excerpts. Treat the excerpts as supplied transcriptions until the original thread is independently located and captured.
+
+### Reported rendering and gameplay issues
+
+A community commenter reported the following observations about a Modern Legacy Vita build:
+
+- A Nether visual effect was being worked on; the commenter also noted that mob tint had been fixed.
+- Water appeared to have an opacity cutoff. The commenter questioned whether this was expected behavior on Vita and said they had not seen the official Vita version behave that way.
+- Settings reportedly did not persist after closing the game.
+- The first-person hand/arm appeared detached from the player body. The commenter speculated that older hand animations from leaked LCE versions might be involved; this is speculation, not a confirmed cause.
+- Powder-snow block particles reportedly rendered incorrectly and caused frame-rate drops.
+- The fireworks hand animation reportedly did not play.
+
+These are community-reported observations, not independently reproduced bugs. The water behavior should not be described as an intentional Vita limitation without platform-specific evidence. The particle report suggests a useful performance test area, but it does not establish whether the bottleneck is particle count, overdraw, allocation, update cost, or another issue.
+
+### Developer statement: survival-mode audio pressure and microstuttering
+
+In a separate reply quoted by the archive maintainer, a project representative stated that Survival mode was experiencing microstuttering because of “extra pressure on the sound engine,” and that the team was working on a fix. The same reply referred to an updated VPK being added to the post.
+
+This is a developer-attributed explanation and is the strongest evidence in this set that audio workload was being investigated as a source of performance stutter. It does not identify the audio library, exact code path, thread model, number of active voices, or the specific optimization being implemented. Do not infer a particular audio-engine architecture from this statement alone.
+
+A subsequent community reply said the updated build had fixed the issue they had encountered and described performance as approximately locked to 60 FPS, with occasional microstutters remaining. The player praised the performance relative to the original Minecraft Vita experience despite the additional features. This is one player's subjective report; it is not a controlled benchmark or a guarantee of consistent 60 FPS across hardware, worlds, or gameplay conditions.
+
+**Research leads:** compare audio activity and frame pacing between Survival and other modes; inspect sound-event frequency, simultaneous playback, resource loading, audio-thread synchronization, and allocation behavior where lawful source or instrumentation is available. Separately profile powder-snow particles and other transparent effects. Record frame-time distributions rather than relying only on average FPS.
+
+### Developer clarification: team, AI allegations, source availability, and distribution concerns
+
+The archive maintainer also supplied a longer first-person developer statement from the discussion. In it, the speaker said they personally had not used AI and, to their knowledge, their friends had not either. They described friends as skilled developers who work on the technical side while the speaker handles publishing, and said the group did not want their identities revealed. The speaker added that they would not object if a friend had used AI without telling them.
+
+The developer argued that the project's progress was unusually ambitious, contrasting it with other projects they believed had not progressed as far through later Minecraft versions. These are the developer's views, not independently verified measures of project progress or AI use. The archive cannot establish whether AI tools were or were not used.
+
+The developer further stated that source code had been shared on Discord but would not be posted on Reddit because of perceived DMCA risk. They expressed the view that obtaining assets from Mojang and requiring Microsoft login through the project's launcher might lower some risk, while emphasizing that they considered the project's modern content and accumulated work too valuable to expose to a potential automated takedown.
+
+This is a record of the developer's stated reasoning, not legal advice or a determination of copyright compliance. Official asset access and Microsoft authentication do not, by themselves, establish permission to distribute modified game code, assets, or a game build. The project's actual legal position depends on the materials and distribution methods involved.
+
+The developer also asked other community members not to assume facts about the project or harass them, and said they wanted to share the project without being drawn into arguments. The archive records this as the speaker's stated community boundary and does not attempt to identify private team members.
+
+### Community criticism and disputed claims
+
+The maintainer supplied a further sarcastic community comment responding to the developer's clarification. The commenter alleged that the developer was lying about AI usage, questioned whether the claimed scope of work—porting many updates and patches and rewriting substantial parts of LCE code—could plausibly have been completed in approximately two months, warned that distribution could still create legal trouble, and raised a concern about the number of Microsoft accounts being obtained.
+
+These are allegations and rhetorical criticism, not verified findings. The comment does not prove AI use, the amount of code rewritten, infringement, or misuse of Microsoft accounts. The archive has no independent evidence establishing account acquisition or handling practices. Avoid repeating the account allegation as fact or attempting to identify users.
+
+### Preservation assessment and follow-up
+
+Taken together, these excerpts document several distinct strands of the project's public history:
+
+1. Vita rendering and animation feedback, including water transparency, first-person arm presentation, Nether effects, and fireworks animation.
+2. A reported particle-rendering performance problem involving powder-snow particles.
+3. A developer-attributed Survival-mode audio workload issue associated with microstuttering, followed by a player's positive but anecdotal report about an updated VPK.
+4. Public disagreement about AI use, development speed, source-code publication, copyright risk, and Microsoft-account handling.
+5. A developer request to avoid harassment and unsupported assumptions about the project and its contributors.
+
+Keep first-person developer statements, community observations, and hostile or speculative allegations clearly separated. Do not convert a Reddit comment into a confirmed technical fact. If the original thread is later located, add its direct URL, comment permalink, account display name as shown at capture time, and timestamp; preserve screenshots or a text capture with context where permitted. Do not mirror VPKs, game data, proprietary assets, leaked source, private Discord material, or authentication data.
+
