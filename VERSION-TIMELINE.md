@@ -10,21 +10,17 @@ This document is a research index, not a distribution page. It records version r
 - **Historical event** records an event's significance without implying that the underlying material is authorized for redistribution.
 - Dates and version numbers should not be treated as confirmed until supported by a reliable source.
 
-## Historical context: the original Modern Legacy leak
+## Historical context: LCE source-code leak
 
-The original Modern Legacy leak is an important part of the recent community history surrounding Minecraft on PlayStation Vita. Its circulation brought attention to material that had not previously been broadly available to the community and became a point of reference for subsequent discussion, investigation, and community development.
+The alleged **Minecraft: Legacy Console Edition source-code leak** is a separate historical event from the later **Modern Legacy** community project. Public discussion of the alleged leak appeared in February 2026, followed by press coverage in March 2026. Reporting described multi-platform material that included a PS Vita target and appeared to date from the 2014 era; exact build dates and provenance remain uncertain.
 
-This project records the event because it helps explain the context in which later Modern Legacy releases and other Vita-focused efforts emerged. The significance is historical and technical: it encouraged interest in the internals, possibilities, and continued life of the Vita edition.
-
-This record does **not** endorse unauthorized distribution, claim ownership of leaked material, or suggest that public availability grants permission to copy, modify, or redistribute it. This repository will not mirror the leaked files or proprietary game content.
-
-The exact origin, date, contents, authorship, and licensing status of the original leak should be documented only when supported by reliable, attributable evidence. Until then, those details remain **unverified**. The project will distinguish the leak itself from later community projects and releases, and will credit contributors where their work and identities can be reliably established.
+See [HISTORY.md](HISTORY.md) for sources, context, attribution limits, and the distinction between the alleged leak and later Modern Legacy releases. This repository does not mirror leaked files or proprietary game content and does not treat public availability as permission to redistribute.
 
 ## Timeline
 
 | Version / project / event | Category | Date | Evidence / source | Verification |
 |---|---|---|---|---|
-| Original Modern Legacy leak | Historical event | To verify | Original public announcement or contemporaneous record required; no leaked files mirrored here | Event referenced by community; details pending |
+| Alleged Minecraft: Legacy Console Edition source-code leak | Historical event | Public discussion located Feb 28, 2026; press coverage Mar 2, 2026 | [Historical record](HISTORY.md); [Spilled.gg report](https://spilled.gg/minecraft-legacy-console-edition-source-code-builds/); [Hidden Palace catalog entry](https://hiddenpalace.org/Assets/Minecraft_Legacy_Console_Edition/Jan_1%2C_2016_Source_Code) | Reported; provenance, authenticity, and exact build date unverified |
 | Minecraft: PlayStation Vita Edition | Official product | To research | Official historical product references required | Pending |
 | Minecraft Vita 0.8.7 | Community-referenced build | To verify | User-provided community archive reference; no files mirrored here | Unverified |
 | Modern Legacy 0.9.0 | Community project | To verify | Public announcement or release notes required | Pending |
