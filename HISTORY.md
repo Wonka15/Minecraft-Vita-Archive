@@ -85,3 +85,42 @@ The separation is a useful historical detail: the discussion suggests that the 0
 **Source:** [Reddit discussion in r/VitaPiracy](https://www.reddit.com/r/VitaPiracy/s/pC4JvMFM66). The relevant screenshots were supplied by the archive maintainer. The account names and labels are transcribed from the supplied screenshots; the screenshots should be retained as research evidence when the original image attachments are available for repository upload.
 
 This archive does not mirror the cloud files, provide replacement links, or host the VPK, game data, or other proprietary material. A link being publicly visible does not establish permission to redistribute its contents.
+
+
+## Modern Legacy 0.9.0: reported feature announcement and distribution structure
+
+The archive maintainer supplied the text of a community announcement for **Modern Legacy 0.9.0**. The announcement says the release was intended for users still running an earlier launch build and describes a substantial update focused on bug fixes, reduced hitching, frame-rate improvements, and quality-of-life changes.
+
+The following are **features claimed by the announcement**, not features independently tested or verified by this archive:
+
+- Minigames, including claimed cross-play with official and Enhanced Minecraft-hosted minigames.
+- PSN-based cross-play with friends on official and Enhanced Minecraft.
+- Playing worlds with other Modern Legacy players through PSN.
+- Loading Java Edition texture packs.
+- A Java-side world-transfer/conversion mod, described as transferring and converting worlds between Java Edition and Vita.
+- An account login screen.
+- Ad-hoc multiplayer and play over LAN.
+- PSN leaderboards restored.
+- Hardcore mode.
+- Persistent coordinates and day counter.
+- The in-game store redirected to Modrinth for basic texture-pack access; the announcement notes that packs requiring unsupported mods or advanced animation features would not work.
+- Render distance increased to a maximum of 10, with the announcement warning that this could reduce performance to approximately 30 FPS.
+- A clearer font and removal of a component referred to as “iggy.”
+- Menus changed to use the Vita's native design rather than HD-style menus.
+- Skin packs and texture packs restored.
+- World customization options, including world-size scaling described as 3x to 5x and structure density up to 5x.
+- A broad set of additional bug fixes.
+
+The announcement also describes a four-part distribution layout: a full data package for first-time installations, a separate updated-data package for existing installations, a VPK installation package, and a Java Edition transfer mod. It instructs existing users to apply the updated data over their existing data folder rather than reinstalling the full data package.
+
+**Download URLs are intentionally not reproduced in this archive.** The original post included external file-hosting destinations, but this historical record does not link to, mirror, or endorse those downloads. The files have not been independently inspected here, and their authorship, provenance, integrity, safety, and redistribution permissions are not established by the announcement text alone.
+
+### Architecture and multiplayer compatibility: developer-reported explanation
+
+A separate explanation supplied by the archive maintainer describes Modern Legacy as continuing to build on a Java Edition-derived foundation associated with leaked 4J Studios Minecraft Vita Edition source material. The explanation says the project is not currently a Bedrock Edition implementation.
+
+It proposes that Bedrock players could potentially connect indirectly by using a hosted Java Edition server with Geyser, which bridges Bedrock clients to Java servers. It also describes native or direct Bedrock compatibility as a substantial future engineering project because Bedrock's network protocol changes over time and differs from Java Edition.
+
+These statements are recorded as **developer/community-reported technical context**, not as an independently verified code audit. This archive has not authenticated the alleged source-code lineage, inspected the relevant implementation, tested Geyser interoperability, or confirmed current protocol compatibility. Geyser is a protocol bridge; its existence does not mean the Vita client itself supports Bedrock networking.
+
+**Version distinction:** this feature announcement and its four-part distribution description explicitly identify **Modern Legacy 0.9.0**. They must not be attributed to 0.9.7 without separate evidence. The 0.9.7 files mentioned elsewhere by the maintainer remain a separate, not-yet-inspected research item.
